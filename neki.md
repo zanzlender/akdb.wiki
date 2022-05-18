@@ -1,4 +1,4 @@
-<embed src="/blog/images/xxx.pdf" type="application/pdf">
+<embed src="https://github.com/zanzlender/akdb/blob/master/refman.pdf" type="application/pdf"> 
 
 
 <!-- HTML header for doxygen 1.9.1-->
