@@ -1,8 +1,7 @@
 
 
-<object data="http://yoursite.com/the.pdf" type="application/pdf" width="700px" height="700px">
+<object data="https://github.com/zanzlender/akdb/blob/master/refman.pdf" type="application/pdf" width="700px" height="700px">
     <embed src="http://yoursite.com/the.pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
     </embed>
 </object>
 
@@ -36,6 +35,7 @@
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
+<embed src="/blob/master/refman.pdf" type="application/pdf"> 
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
